@@ -12,6 +12,7 @@ usage: awsvpn-cli [<options>] (-c | -C) <profile>
    or: awsvpn-cli [<options>] -s
 
 Generic options
+    -h, --help            print usage
     -v, --verbose         print the actions being taken
 
 Specific awsvpn-cli actions:

@@ -88,6 +88,7 @@ usage: ${ZSH_ARGZERO:t} [<options>] (-c | -C) <profile>
    or: ${ZSH_ARGZERO:t} [<options>] -s
 
 Generic options
+    -h, --help            print usage
     -v, --verbose         print the actions being taken
 
 Specific ${ZSH_ARGZERO:t} actions:
