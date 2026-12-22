@@ -8,6 +8,7 @@ _arguments -C -A '-*' : \
     '(-c --connect -C --force-connect -d --disconnect)'{-C+,--force-connect=}'[connect to a profile, disconnecting if necessary]:profile:->profile' \
     '(-d --disconnect)'{-d,--disconnect}'[disconnect from a profile]' \
     '(-p --profiles)'{-p,--profiles}'[display the configured profiles]' \
+    '(-r --running)'{-r,--running}'[exit 0 if running, 1 otherwise]' \
     '(-s --show)'{-s,--show}'[show the currently connected profile]' \
     '(-h --help)'{-h,--help}'[print usage]' \
     '(-v --verbose)'{-v,--verbose}'[print the actions being taken]' && ret=0
